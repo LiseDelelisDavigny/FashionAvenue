@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""/>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+    <nav class="navbar"> 
+        <div class="Logo">FASHION AVENUE</div>
+        <div class="menu">
+            <a href="index.html">Accueil</a>
+            <a href="stylebook.html">Stylebook</a>
+            <a href="events.html" class="active">Events</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+
+
+
+    <div class="fw-history">
+        <div class="top-fw">
+            <!-- <img class="img-fw" src="img/events/fashion-week.webp" alt="Fashion Week"> -->
+            <h2>Petite histoire de la Fashion Week</h2>
+        </div>
+        <div class="fw-txt">
+            <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.<br><br>
+
+                Lorem ipsum dolor sit amet conLorem ipsum dolor sit amet consectetur adipiscing elit. Sem placerat in id cursus mi pretium tellus. Sed diam urna tempor pulvinar vivamus fringilla lacus. Nisl malesuada lacinia integer nunc posuere ut hendrerit. Ad litora torquent per conubia nostra inceptos himenaeos. Dis parturient montes nascetur ridiculus mus donec rhoncus. Maximus eget fermentum odio phasellus non purus est. Dictum risus blandit quis suspendisse aliquet 
+                <br>nisi sodales. Luctus nibh finibus facilisis dapibus etiam interdum tortor. Tincidunt nam porta elementum a enim euismod quam. Velit aliquam imperdiet mollis nullam volutpat porttitor ullamcorper. Primis vulputate ornare sagittis vehicula praesent dui felis. Accumsan maecenas potenti ultricies habitant morbi senectus netus. Hac habitasse platea dictumst lorem ipsum dolor sit.sectetur adipiscing elit. 
+                Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.<br><br>
+                
+                Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.<br>
+            </p>
+        </div>
+    </div> <!-- /FW-history -->
+
+
+
+    <div class="events-page">
+        <div class="evnt-txt">
+            <h1>Événements à venir</h1>
+            <p>Découvrez les prochains événements à venir dans le monde de la mode.</p>
+        </div>
+        
+        <div class="content">
+            <div id="map" class="map-container"></div> 
+            <div class="event-list">
+                <h2>Liste des événements</h2>
+                <ul>
+                    <li
+                        data-title="Paris Fashion Week Homme Printemps/Été 2026"
+                        data-start="20250617T100000" 
+                        data-end="20250622T180000"
+                        data-location="Le jardin des Tuileries, Paris, France">
+
+                        <h3>Paris Fashion Week Homme Printemps/Été 2026</h3>
+                        <p>Date: 17 - 22 juin 2025</p>
+                        <p>Lieu: Le jardin des Tuileries, Paris, France</p>
+                        <div class="btn-group">
+                            <input type="button" class="share-btn" value="Partager">
+                            <input type="button" class="add-btn" value="Ajouter à mon calendrier">
+                        </div>
+                    </li>
+                    <li 
+                        data-title="Haute Couture Paris Été 2025"
+                        data-start="20250623T100000"
+                        data-end="20250625T180000"
+                        data-location="Le Palais de Tokyo, Paris, France">
+                        
+                        <h3>Haute Couture Paris Été 2025</h3>
+                        <p>Date: 23 - 25 juin 2025</p>
+                        <p>Lieu: Le Palais de Tokyo, Paris, France</p>
+                        <div class="btn-group">
+                            <input type="button" class="share-btn" value="Partager">
+                            <input type="button" class="add-btn" value="Ajouter à mon calendrier">
+                        </div>
+                    </li>
+                    <li
+                        data-title="Exposition 'Mode & Innovation'"
+                        data-start="20250401T100000"
+                        data-end="20250930T180000"
+                        data-location="Musée des Arts Décoratifs, Paris, France">
+                        <h3>Exposition "Mode & Innovation"</h3>
+                        <p>Date: avril - septembre 2025</p>
+                        <div class="btn-group">
+                            <input type="button" class="share-btn" value="Partager">
+                            <input type="button" class="add-btn" value="Ajouter à mon calendrier">
+                        </div>
+                    </li> 
+                    <li
+                        data-title="Louvre Couture"
+                        data-start="20250124T100000"
+                        data-end="20250824T180000"
+                        data-location="Musée du Louvre, Paris, France">
+
+                        <h3>Louvre Couture</h3>
+                        <p>Date: 24 janvier - 24 août 2025</p>
+                        <p>Lieu: Musée du Louvre, Paris, France</p>
+                        <div class="btn-group">
+                            <input type="button" class="share-btn" value="Partager">
+                            <input type="button" class="add-btn" value="Ajouter à mon calendrier">
+                        </div>
+                    </li>
+                </ul>
+            </div> <!-- /event-list -->
+        </div> <!-- /content -->
+    </div> <!-- /events-page -->
+
+
+    <div class="footer">
+        <div class="social-icons">
+            <a href="#"><img src="img/facebook.png" alt="Facebook"></a>
+            <a href="#"><img src="img/insta.png" alt="Instagram"></a>
+            <a href="#"><img src="img/twitter.png" alt="Twitter"></a>
+        </div>
+        <p>&copy; 2025 Fashion Avenue. Tous droits réservés.</p>
+        <p>Créé par Lise Delelis</p>
+    </div>
+
+
+
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin="">
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+        // 1. Initialisation de la carte
+
+        const map = L.map('map').setView([48.8566, 2.3522], 12);
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+          attribution: '&copy; OpenStreetMap contributors'
+        }).addTo(map);
+
+        const cssIcon = L.divIcon({
+            className: 'my-div-icon',
+            iconSize: [30, 30],
+            iconAnchor: [15, 30],
+            popupAnchor: [0, -30],
+        });
+
+      
+        // 2. Mes événements
+        const events = [
+            { title: "Paris Fashion Week Homme Printemps/Été 2026", coords: [48.8635, 2.3275] },
+            { title: "Haute Couture Paris Été 2025",               coords: [48.8646, 2.2967] },
+            { title: "Exposition 'Mode & Innovation'",             coords: [48.8619, 2.3358] },
+            { title: "Louvre Couture",                             coords: [48.8606, 2.3376] },
+        ];
+      
+        // 3. Création des marqueurs et stockage
+        const markers = events.map(evt => {
+            const marker = L.marker(evt.coords, { icon: cssIcon })
+              .addTo(map)
+              .bindPopup(`<strong>${evt.title}</strong>`);
+            return marker;
+          });
+      
+          // 4. Liste d’événements
+        const items = document.querySelectorAll('.event-list li');
+        items.forEach((li, i) => {
+            li.addEventListener('click', () => {
+              // recentre la carte sur l'événement
+            map.flyTo(events[i].coords, 17, { animate: true });
+              // ouvre la popup associée à ce marqueur
+            map.once('moveend', () => {
+              markers[i].openPopup();
+            });
+            });
+          });
+      
+          // 5. Centrage initial et popup ouverte
+        map.setView(events[0].coords, 13);
+        markers[0].openPopup();
+        });
+
+        ///////////////////////////////////////  
+        // BOUTON "Ajouter à mon calendrier"//
+        ///////////////////////////////////////
+
+        document.querySelectorAll('.add-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const li = btn.closest('li');
+                const title = li.dataset.title;
+                const dataStart = li.dataset.start;
+                const dataEnd = li.dataset.end;
+                const location = li.dataset.location;
+            // 1. contenu calendrier
+            const icsLine = [
+                "BEGIN:VCALENDAR",
+                "VERSION:2.0",
+                "PRODID:-//Fashion Avenue//Events Calendar//FR",
+                "BEGIN:VEVENT",
+                `UID:${Date.now()}@fashionavenue.local`,
+                `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, '').split('.')[0]}Z`,
+                `DTSTART:${dataStart}`,
+                `DTEND:${dataEnd}`,
+                `SUMMARY:${title}`,
+                `LOCATION:${location}`,
+                "END:VEVENT",
+                "END:VCALENDAR"
+            ].join('\r\n');
+
+            // 2. Blob
+            const blob = new Blob([icsLine], { type: 'text/calendar;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `${title}.ics`;
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+            URL.revokeObjectURL(url);
+        });
+    });
+
+    </script>
+      
+</body> 
+</html>
